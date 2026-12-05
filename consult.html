@@ -51,10 +51,11 @@
 .shots figcaption{margin-top:12px;font-size:13px;color:var(--t2);letter-spacing:.04em;line-height:1.7}
 .shots figcaption b{display:block;font-weight:400;color:var(--t1,inherit);font-size:14.5px;margin-bottom:2px}
 .shots.one{grid-template-columns:minmax(0,560px)}
+.shots.duo{grid-template-columns:1.55fr 1fr;align-items:start}
 .line-box{display:flex;align-items:center;gap:22px;margin-top:26px}
 .line-box img{width:132px;height:132px;border-radius:6px;background:#fff;padding:6px}
 .line-box a{word-break:break-all;text-decoration:underline;text-underline-offset:4px}
-@media(max-width:860px){.shots{grid-template-columns:1fr}.line-box{align-items:flex-start}}
+@media(max-width:860px){.shots,.shots.duo{grid-template-columns:1fr}.line-box{align-items:flex-start}}
 </style>
 </head>
 <body>
@@ -181,8 +182,9 @@
     <figure><img src="assets/img/consult/tool-result.jpg" alt="面診工具結果卡：建議處理順序與今日安排" loading="lazy"><figcaption><b>面診結果</b>建議的處理順序與當日安排，整理成一張圖讓客人帶走</figcaption></figure>
   </div>
   <h3 class="up-h rv" style="margin-top:clamp(48px,7vw,84px)">客製版範例：肌·癒店內使用的版本</h3>
-  <div class="shots one rv">
-    <figure><img src="assets/img/consult/custom-jiyu.jpg" alt="肌·癒店內使用的客製版面診工具首頁" loading="lazy"><figcaption><b>放入店內的課程與價目</b>肌·癒每天使用的版本，依敏感肌膚與一般肌膚分流，並連結店內的價目表與課後衛教</figcaption></figure>
+  <div class="shots duo rv">
+    <figure><img src="assets/img/consult/custom-jiyu.jpg" alt="肌·癒店內使用的客製版面診工具首頁，平板畫面" loading="lazy"><figcaption><b>平板畫面：放入店內的課程與價目</b>肌·癒每天使用的版本，依敏感肌膚與一般肌膚分流，並連結店內的價目表與課後衛教</figcaption></figure>
+    <figure><img src="assets/img/consult/report-jiyu.jpg" alt="肌·癒店內版面診工具產生的客人專屬報告" loading="lazy"><figcaption><b>客人專屬報告</b>面診結束後產生，內容包含膚況分析、推薦方案、居家保養順序與習慣調整建議。圖中姓名為示意</figcaption></figure>
   </div>
   <h3 class="up-h rv" style="margin-top:clamp(48px,7vw,84px)">客製版可以調整風格</h3>
   <div class="shots rv">
