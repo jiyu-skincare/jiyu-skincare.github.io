@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&family=Noto+Sans+TC:wght@200;300;400&family=Noto+Serif+TC:wght@300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site-v2.css">
+<link rel="stylesheet" href="assets/site-v2.css?v=20261211">
 <style>
 /* 本頁專用：三欄學費與時間表（與 academy.html 相同寫法） */
 .plans.three{grid-template-columns:repeat(3,1fr)}
@@ -55,8 +55,8 @@
 
 <nav>
   <a class="brand" href="index.html">肌·癒</a>
-  <div class="nav-links">
-    <a href="consult.html">面診諮詢課</a>
+  <div class="nav-links has-keep">
+    <a class="keep" href="consult.html">面診諮詢課</a>
     <a href="#missing">課堂上較少教的</a>
     <a href="#choose">如何選擇</a>
     <a href="#brand">品牌專班</a>
@@ -74,7 +74,10 @@
     <div class="sub-en">FOR PRACTISING SKIN MANAGERS</div>
     <p class="lead">給已經在接客的皮膚管理師。上過課、手法也熟練，遇到客人的肌膚狀況，仍然不確定該從哪裡開始。進修課程從動手之前的判斷教起，再依您想補強的部分選課。</p>
     <div class="price-row"><b>NT$ 6,000 起</b><span>單科班</span><span>每科 3 小時</span></div>
-    <a class="btn-line" href="https://lin.ee/q8huqEI" target="_blank" rel="noopener">LINE 專人諮詢</a>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:34px">
+      <a class="btn-line" style="margin-top:0" href="consult.html">面診諮詢課</a>
+      <a class="btn-line ghost" style="margin-top:0" href="https://lin.ee/q8huqEI" target="_blank" rel="noopener">LINE 專人諮詢</a>
+    </div>
   </div>
   <div class="split-img is-tex"><div class="tex umber" data-word="MASTERCLASS" aria-hidden="true"></div></div>
 </header>

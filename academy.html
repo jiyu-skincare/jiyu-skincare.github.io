@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&family=Noto+Sans+TC:wght@200;300;400&family=Noto+Serif+TC:wght@300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site-v2.css">
+<link rel="stylesheet" href="assets/site-v2.css?v=20261211">
 <style>
 /* 本頁專用：三欄版的 plans 與時間表 */
 .plans.three{grid-template-columns:repeat(3,1fr)}
@@ -42,11 +42,13 @@
 
 <nav>
   <a class="brand" href="index.html">肌·癒</a>
-  <div class="nav-links">
+  <div class="nav-links has-keep">
     <a href="#ladder">如何選擇</a>
     <a href="#trial">一日體驗班</a>
     <a href="#upgrade">學費</a>
     <a href="#faq">常見問題</a>
+    <a href="advanced.html">進修課程</a>
+    <a class="keep" href="consult.html">面診諮詢課</a>
     <a class="btn-line" href="https://lin.ee/q8huqEI" target="_blank" rel="noopener">LINE 專人諮詢</a>
   </div>
 </nav>
@@ -59,7 +61,10 @@
     <div class="sub-en">SKIN MANAGEMENT ACADEMY</div>
     <p class="lead">三個班別，依您目前的狀況選擇，不需要依序上課。已經確定方向的人，可以直接報名全科班。繼續往上學時，之前繳過的學費會直接扣掉。</p>
     <div class="price-row"><b>NT$ 3,980</b><span>一日體驗班</span><span>12:00 至 17:00</span></div>
-    <a class="btn-line" href="https://lin.ee/q8huqEI" target="_blank" rel="noopener">LINE 專人諮詢</a>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:34px">
+      <a class="btn-line" style="margin-top:0" href="https://lin.ee/q8huqEI" target="_blank" rel="noopener">LINE 專人諮詢</a>
+      <a class="btn-line ghost" style="margin-top:0" href="consult.html">已在接客：面診諮詢課</a>
+    </div>
   </div>
   <div class="split-img is-tex"><div class="tex umber" data-word="ACADEMY" aria-hidden="true"></div></div>
 </header>
@@ -308,6 +313,7 @@
     </dl>
     <div class="visit-links">
       <a class="btn-line" href="https://lin.ee/q8huqEI" target="_blank" rel="noopener">LINE 專人諮詢</a>
+      <a class="btn-line ghost" href="consult.html">面診諮詢課</a>
       <a class="btn-line ghost" href="advanced.html">已在接客，查看進修課程</a>
       <a class="btn-line ghost" href="index.html">回到官網首頁</a>
     </div>
