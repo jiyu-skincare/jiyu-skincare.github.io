@@ -15,7 +15,8 @@
 <meta property="og:url" content="https://jiyu-skincare.github.io/consult.html">
 <meta property="og:image" content="https://jiyu-skincare.github.io/assets/img/consult-session.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<!-- 最後更新 2026-12-05。面診諮詢課獨立頁，Becky 指示：私訊要直接傳這一頁的連結，進修頁連過來。
+<!-- 最後更新 2026-12-11。同日 Becky 指示：放上新版通用工具的截圖（基本資料、進階問診、鑑別結果、結果卡，另有三種內建風格各一組），並把「面診諮詢技巧」大綱（來源：staff-sop-content/2026-07-13_面診技巧-員工版.md，八個單元）放進本頁。舊的通用版截圖與霧玫瑰、墨綠示意圖已移除。
+     2026-12-05：面診諮詢課獨立頁，Becky 指示：私訊要直接傳這一頁的連結，進修頁連過來。
      規格（Becky 2026-12-05 定）：一對一、13:00 至 17:00、原價 12,000、優惠 8,800 限前五位報名、附自製面診工具可永久使用、不需要肌膚檢測儀；
      客製版工具：課程加客製合計 12,000（原價 18,000），日後更改每次 1,000。同日新增加購：課後包堂升單工具 +3,000，限客製版者，依店內包堂價格設計。課程尚未開發完成，課表未放。同日 Becky 補充：工具會產生客人專屬報告（面診結果、保養習慣要調整的地方）；客製版多了依面診結果推薦店內課程、加購品項、保養品，她的說法是大幅增加回頭率、美容師不用硬記死背可順理成章升單，頁面寫成「有助於提高回客率」「不需要背誦」；風格示意改用她的店內版面診工具換色。價格以本頁與 advanced.html 學費區為準，兩邊要一起改。 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -55,7 +56,15 @@
 .line-box{display:flex;align-items:center;gap:22px;margin-top:26px}
 .line-box img{width:132px;height:132px;border-radius:6px;background:#fff;padding:6px}
 .line-box a{word-break:break-all;text-decoration:underline;text-underline-offset:4px}
-@media(max-width:860px){.shots,.shots.duo{grid-template-columns:1fr}.line-box{align-items:flex-start}}
+.shots.trio{grid-template-columns:repeat(3,1fr);align-items:start}
+.shots.trio img+img{margin-top:14px}
+.outline{display:grid;grid-template-columns:repeat(2,1fr);column-gap:clamp(36px,6vw,88px);border-top:1px solid var(--ln);counter-reset:unit}
+.outline>div{counter-increment:unit;display:grid;grid-template-columns:3.6em 1fr;padding:26px 0 28px;border-bottom:1px solid var(--ln)}
+.outline>div::before{content:counter(unit,decimal-leading-zero);font-family:Jost,sans-serif;font-weight:300;font-size:21px;letter-spacing:.08em;line-height:1.35;color:var(--t2)}
+.outline h3{font-size:16.5px;font-weight:400;letter-spacing:.07em;line-height:1.65}
+.outline ul{margin-top:10px}
+.outline li{list-style:none;font-size:13.5px;line-height:1.95;color:var(--t2)}
+@media(max-width:860px){.shots,.shots.duo,.shots.trio{grid-template-columns:1fr}.shots.trio img+img{width:64%}.outline{grid-template-columns:1fr}.line-box{align-items:flex-start}}
 </style>
 </head>
 <body>
@@ -64,6 +73,7 @@
   <a class="brand" href="index.html">肌·癒</a>
   <div class="nav-links">
     <a href="#about">課程內容</a>
+    <a href="#outline">課程大綱</a>
     <a href="#tool">面診工具</a>
     <a href="#screens">工具畫面</a>
     <a href="#tuition">學費</a>
@@ -104,6 +114,85 @@
     </dl>
   </div>
   <div class="split-img is-tex"><div class="tex deep" data-word="CONSULT" aria-hidden="true"></div></div>
+</section>
+
+<section class="sec on-sand" id="outline">
+  <div class="sec-head rv">
+    <div class="eyebrow">課程大綱 · <span class="en">Outline</span></div>
+    <h2 class="h-lg" style="text-wrap:balance">面診諮詢技巧，<strong>由建立信任到課後追蹤</strong></h2>
+    <p class="lead">除了面診工具的操作，課程也包含完整的面診諮詢技巧，依實際面診的順序分為八個單元。講師會依您店內的客群與課程，調整各單元的比重。</p>
+  </div>
+  <div class="outline rv">
+    <div><div>
+      <h3>面診前的準備</h3>
+      <ul>
+        <li>建立自己的信心，以專業而輕鬆的方式面對客人</li>
+        <li>信任的四個要素：可信度、可靠度、親密度與利他</li>
+        <li>以自我揭示拉近距離，站在客人的立場提出建議</li>
+      </ul>
+    </div></div>
+    <div><div>
+      <h3>破冰三招</h3>
+      <ul>
+        <li>第一次見面便主動問候</li>
+        <li>具體而真誠的細節讚美</li>
+        <li>請客人幫一個小忙，拉近彼此的距離</li>
+      </ul>
+    </div></div>
+    <div><div>
+      <h3>面診流程：先問診，再觀察</h3>
+      <ul>
+        <li>將「想做的項目」轉為「想處理的肌膚狀況」</li>
+        <li>問診三層：肌膚狀況、可能的成因、過去的處理經驗</li>
+        <li>觀察、傾聽、詢問與觸摸確認四個動作</li>
+        <li>問診表由皮膚管理師為客人填寫</li>
+        <li>店內有肌膚檢測儀時，放在問診之後，用來印證前面的判斷</li>
+      </ul>
+    </div></div>
+    <div><div>
+      <h3>提出方案</h3>
+      <ul>
+        <li>將表面的狀況歸納為四類根本問題：發炎、色素、屏障、老化</li>
+        <li>分辨主要需求與次要需求</li>
+        <li>先說明處理的思路，再提出方案</li>
+        <li>分階段安排：先處理當下的困擾，再穩定肌膚的基礎</li>
+      </ul>
+    </div></div>
+    <div><div>
+      <h3>以案例說明</h3>
+      <ul>
+        <li>選擇膚況與處理方向相近的案例</li>
+        <li>說明過程與各階段的變化，讓客人有具體的參考</li>
+      </ul>
+    </div></div>
+    <div><div>
+      <h3>成交的心態</h3>
+      <ul>
+        <li>與客人站在同一邊，一起選擇適合的方案</li>
+        <li>讓客人親口表達意願</li>
+        <li>彼此是合作關係，共同朝目標努力</li>
+        <li>兼顧感性與理性，提供足夠的專業說明</li>
+      </ul>
+    </div></div>
+    <div><div>
+      <h3>成交流程</h3>
+      <ul>
+        <li>取得客人對方案的認可</li>
+        <li>由最需要的項目開始，不勉強一次到位</li>
+        <li>以二選一的方式提出方案</li>
+        <li>面對價格疑慮：先認同，再說明</li>
+      </ul>
+    </div></div>
+    <div><div>
+      <h3>課後追蹤與客情經營</h3>
+      <ul>
+        <li>服務紀錄與前後對比照</li>
+        <li>付款後的三個動作</li>
+        <li>回訪與下次邀約</li>
+        <li>提前說明過程中可能出現的肌膚變化</li>
+      </ul>
+    </div></div>
+  </div>
 </section>
 
 <section class="sec on-dark tone-b" id="tool">
@@ -152,12 +241,12 @@
   <h3 class="up-h rv" id="versions" style="margin-top:clamp(40px,6vw,72px)">客製版多了哪些功能</h3>
   <dl class="cmp rv">
     <div class="hd"><dt></dt><dd>通用版</dd><dd>客製版</dd></div>
-    <div><dt>面診流程</dt><dd>問診、現場觀察與處理順序</dd><dd>相同，並可依您的服務項目調整題目</dd></div>
+    <div><dt>面診流程</dt><dd>保養習慣問診、進階問診、現場觀察、鑑別結果與處理順序</dd><dd>相同，並可依您的服務項目調整題目</dd></div>
     <div><dt>客人專屬報告</dt><dd>面診結果與保養習慣提醒</dd><dd>相同，並放上您的店名與品牌風格</dd></div>
     <div><dt>推薦課程</dt><dd>未包含</dd><dd>依面診結果推薦您店內的課程</dd></div>
     <div><dt>加購品項</dt><dd>未包含</dd><dd>依膚況列出適合的加購品項與原因</dd></div>
     <div><dt>推薦保養品</dt><dd>未包含</dd><dd>依面診結果推薦店內的居家保養品，客人回家後持續保養，有助於提高回客率</dd></div>
-    <div><dt>介面風格</dt><dd>固定樣式</dd><dd>依您的品牌調整配色與店名</dd></div>
+    <div><dt>介面風格</dt><dd>內建三種版面風格，可自行切換</dd><dd>依您的品牌調整配色與店名</dd></div>
     <div><dt>課後包堂升單工具</dt><dd>無法加購</dd><dd>可加購，NT$ 3,000。依您店內的包堂價格設計，課程結束後向客人說明包堂方案</dd></div>
     <div><dt>課程加工具</dt><dd>優惠價 NT$ 8,800</dd><dd>優惠價 NT$ 12,000</dd></div>
   </dl>
@@ -176,21 +265,25 @@
   <div class="sec-head rv">
     <div class="eyebrow">工具畫面 · <span class="en">Screens</span></div>
     <h2 class="h-lg" style="text-wrap:balance">面診工具的<strong>實際畫面</strong></h2>
-    <p class="lead">以下為通用版面診工具的畫面。客人依序回答問題，最後整理成一張面診結果，可以儲存或分享給客人。</p>
+    <p class="lead">以下為通用版面診工具的畫面。客人依序回答問題，畫面依回答整理出鑑別結果、處理順序與保養習慣提醒，最後產生一張面診結果，可以儲存或分享給客人。</p>
   </div>
   <div class="shots rv">
-    <figure><img src="assets/img/consult/tool-questions.jpg" alt="面診工具問診畫面：膚質與目前最在意的肌膚狀況" loading="lazy"><figcaption><b>問診畫面</b>膚質與目前最在意的肌膚狀況，以點選的方式完成</figcaption></figure>
-    <figure><img src="assets/img/consult/tool-result.jpg" alt="面診工具結果卡：建議處理順序與今日安排" loading="lazy"><figcaption><b>面診結果</b>建議的處理順序與當日安排，整理成一張圖讓客人帶走</figcaption></figure>
+    <figure><img src="assets/img/consult/flow-1-profile.jpg" width="1180" height="820" alt="面診工具基本資料畫面：稱呼、膚質與今天最想處理的肌膚狀況" loading="lazy"><figcaption><b>基本資料</b>膚質與當天最想處理的肌膚狀況，以點選的方式完成</figcaption></figure>
+    <figure><img src="assets/img/consult/flow-2-deep.jpg" width="1180" height="820" alt="面診工具進階問診畫面：敏感肌膚問診的題目" loading="lazy"><figcaption><b>進階問診</b>依客人在意的狀況，帶出敏感、痘痘或斑點的進階題目</figcaption></figure>
+    <figure><img src="assets/img/consult/flow-3-result.jpg" width="1180" height="820" alt="面診工具鑑別結果畫面：膚況類型與鑑別重點" loading="lazy"><figcaption><b>鑑別結果</b>依問診與現場觀察的回答，整理出膚況類型與鑑別重點，皮膚管理師可以依觀察切換</figcaption></figure>
+    <figure><img src="assets/img/consult/flow-4-card.jpg" width="1180" height="820" alt="面診工具產生面診結果卡，可以分享或儲存圖片" loading="lazy"><figcaption><b>面診結果</b>處理順序、當日安排與保養習慣提醒整理成一張圖，可以儲存或分享給客人</figcaption></figure>
   </div>
+  <h3 class="up-h rv" style="margin-top:clamp(48px,7vw,84px)">通用版內建三種版面風格</h3>
+  <div class="shots trio rv">
+    <figure><img src="assets/img/consult/style-classic.jpg" width="1180" height="820" alt="面診工具經典暖棕風格的問診畫面" loading="lazy"><img src="assets/img/consult/card-classic.jpg" width="760" height="1506" alt="經典暖棕風格的面診結果卡" loading="lazy"><figcaption><b>經典暖棕</b>肌·癒店內使用的版面：左側標題、右側題卡，暖棕色調</figcaption></figure>
+    <figure><img src="assets/img/consult/style-magazine.jpg" width="1180" height="820" alt="面診工具黑白雜誌風格的問診畫面" loading="lazy"><img src="assets/img/consult/card-magazine.jpg" width="760" height="1553" alt="黑白雜誌風格的面診結果卡" loading="lazy"><figcaption><b>黑白雜誌</b>直角、粗線與特大數字，選取的選項整格反白</figcaption></figure>
+    <figure><img src="assets/img/consult/style-morandi.jpg" width="1180" height="820" alt="面診工具莫蘭迪風格的問診畫面" loading="lazy"><img src="assets/img/consult/card-morandi.jpg" width="760" height="1506" alt="莫蘭迪風格的面診結果卡" loading="lazy"><figcaption><b>莫蘭迪</b>置中單欄、大圓角與膠囊形選項，色調柔和</figcaption></figure>
+  </div>
+  <p class="notes rv">三種風格可以在工具內切換，客人帶走的面診結果卡會跟著風格改變。</p>
   <h3 class="up-h rv" style="margin-top:clamp(48px,7vw,84px)">客製版範例：肌·癒店內使用的版本</h3>
   <div class="shots duo rv">
     <figure><img src="assets/img/consult/custom-jiyu.jpg" alt="肌·癒店內使用的客製版面診工具首頁，平板畫面" loading="lazy"><figcaption><b>平板畫面：放入店內的課程與價目</b>肌·癒每天使用的版本，依敏感肌膚與一般肌膚分流，並連結店內的價目表與課後衛教</figcaption></figure>
     <figure><img src="assets/img/consult/report-jiyu.jpg" alt="肌·癒店內版面診工具產生的客人專屬報告" loading="lazy"><figcaption><b>客人專屬報告</b>面診結束後產生，內容包含膚況分析、推薦方案、居家保養順序與習慣調整建議。圖中姓名為示意</figcaption></figure>
-  </div>
-  <h3 class="up-h rv" style="margin-top:clamp(48px,7vw,84px)">客製版可以調整風格</h3>
-  <div class="shots rv">
-    <figure><img src="assets/img/consult/style-rose.jpg" alt="面診工具風格示意：霧玫瑰色" loading="lazy"><figcaption><b>風格示意一</b>霧玫瑰色系，以肌·癒店內版為基礎調整</figcaption></figure>
-    <figure><img src="assets/img/consult/style-green.jpg" alt="面診工具風格示意：墨綠色" loading="lazy"><figcaption><b>風格示意二</b>墨綠色系，以肌·癒店內版為基礎調整</figcaption></figure>
   </div>
   <p class="notes rv">畫面中的店名、課程與價格皆為示意。客製版會依您店內的品牌色與課程內容調整。</p>
 </section>
